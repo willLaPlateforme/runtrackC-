@@ -1,8 +1,13 @@
 #include <iostream>
-using namespace sdt;
+using namespace std;
 
-main (){
+int main() {
+    int n;
 
-    do {}
-    while(cout << "donner un nombre > 0 ", cin >> n, n <= 0);
+    do {
+        cout << "Donnez un nombre > 0 : ";
+        cin >> n;
+    } while (n <= 0);
+
+    return 0;
 }
